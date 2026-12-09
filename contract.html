@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -16,26 +15,17 @@
     <!-- Vicunadator validator -->
     <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
 
-    <!-- Accumulus validator: must be last in head -->
+    <!-- Accumulus validator -->
     <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
 </head>
 
 <body>
 
-    <header>
-        <h1>Gedeon Ndjibu's Golden Nighthawk | WEB250</h1>
-
-        <p><em>Building the web, one project at a time.</em></p>
-
-        <nav>
-            <a href="index.html">Home</a>
-            <a href="introduction.html">Introduction</a>
-            <a href="contract.html">Contract</a>
-            <a href="about.html">About</a>
-        </nav>
-    </header>
+    <!-- DIV and ID are required to load the shared header dynamically. -->
+    <div id="header-container"></div>
 
     <main>
+
         <h2>Contract</h2>
 
         <p>
@@ -70,27 +60,13 @@
             Signed, <em>Gedeon Ndjibu, August 27, 2026</em>
         </p>
 
-        <img src="images/NIghthawk.jpg"
-             alt="Golden Nighthawk mascot"
-             width="300">
     </main>
 
-    <footer>
-        <p><em>Building the web, one project at a time.</em></p>
+    <!-- DIV and ID are required to load the shared footer dynamically. -->
+    <div id="footer-container"></div>
 
-        <p>Designed by Gedeon Ndjibu</p>
-
-        <nav>
-            <a href="https://github.com/GEDEONNDJIBU">GitHub</a>
-            <a href="https://www.freecodecamp.org/gedeon243">freeCodeCamp</a>
-            <a href="https://www.codecademy.com/profiles/GedeonNdjibu">Codecademy</a>
-            <a href="https://jsfiddle.net/">JSFiddle</a>
-            <a href="https://www.linkedin.com/in/gedeon-ndjibu-a412521b4">LinkedIn</a>
-        </nav>
-
-        <p>Golden Nighthawk ©2026 - Gedeon Ndjibu</p>
-    </footer>
+    <!-- JavaScript component loader -->
+    <script src="scripts/components.js"></script>
 
 </body>
 </html>
-
