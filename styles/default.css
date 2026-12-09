@@ -21,7 +21,7 @@ body {
 
 h1 {
     font-family: Georgia, serif;
-    font-size: clamp(1.4rem, 3vw, 2.3rem);
+    font-size: clamp(1.3rem, 3vw, 2.3rem);
     margin: 0;
 }
 
@@ -279,11 +279,6 @@ footer p a:hover {
     .header-logo {
         width: 65px;
     }
-
-    h1 {
-        font-size: 1.3rem;
-    }
-
     main {
         width: 95%;
         padding: 15px;
