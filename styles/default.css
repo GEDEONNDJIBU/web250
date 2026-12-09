@@ -261,6 +261,38 @@ footer p a:hover {
     background-color: lightblue;
     color: darkred;
 }
+/* Introduction display name */
+
+h6 {
+    font-family: Georgia, serif;
+    font-size: clamp(0.8rem, 3.8vw, 1.8rem);
+    font-weight: bold;
+    text-align: center;
+    white-space: nowrap;
+    color: darkred;
+    margin: 15px 0;
+}
+
+/* Images and figures */
+
+figure {
+    text-align: center;
+    margin: 20px auto;
+}
+
+figure img {
+    display: block;
+    margin: 0 auto;
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+figcaption {
+    text-align: center;
+    font-style: italic;
+    margin-top: 10px;
+}
 
 /* =========================
    RESPONSIVE DESIGN
